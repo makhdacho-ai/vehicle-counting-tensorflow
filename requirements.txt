@@ -1,0 +1,9 @@
+numpy>=1.23,<2.0
+tensorflow>=2.15,<2.16
+opencv-python>=4.8
+Pillow>=10
+protobuf>=3.20.3,<5
+packaging>=23
+matplotlib>=3.7
+six>=1.16
+

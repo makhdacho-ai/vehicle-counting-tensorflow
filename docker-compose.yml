@@ -1,0 +1,13 @@
+services:
+  vehicle_counting:
+    image: vehicle_counting
+    container_name: vehicle_counting
+    working_dir: /vehicle_counting
+    build:
+      context: .
+    environment:
+      - TF_CPP_MIN_LOG_LEVEL=2
+    command: ["python", "-u", "vehicle_detection_main.py", "imwrite"]
+    volumes:
+      - ./:/vehicle_counting
+
